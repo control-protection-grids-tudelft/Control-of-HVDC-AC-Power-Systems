@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SimAgent · HVDC/AC Control · TU Delft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+<section id="main-content" class="page-hero"><div class="wrap">
+    <div class="breadcrumbs"><a href="../portfolio/index.html">Portfolio</a> / SimAgent</div>
+    <p class="sec-label">Software · AI agents · RSCAD/RTDS · Research prototype</p>
+    <h1>SimAgent</h1>
+    <p class="lede">Human-supervised AI agents for EMT simulation: building, editing and running RSCAD/RTDS models from plain-language requests.</p>
+  </div></section>
+  <section class="block"><div class="wrap detail-grid">
+    <aside>
+      <div class="portfolio-hero-img" style="margin:0"><img src="../assets/portfolio/simagent.jpg" alt="SimAgent"  loading="lazy"/></div>
+      <dl class="side-meta">
+        <dt>Category</dt><dd>Software</dd>
+        <dt>Maturity</dt><dd>Research prototype</dd>
+      </dl>
+      <div class="link-row" style="margin-top:1rem;flex-direction:column;align-items:stretch">
+        <a class="btn btn-outline" href="../portfolio/index.html">All portfolio items</a>
+        <a class="btn btn-outline" href="https://github.com/control-protection-grids-tudelft" target="_blank" rel="noopener">Org on GitHub ↗</a>
+      </div>
+    </aside>
+    <div class="prose">
+      <h2>Description</h2>
+      <p>SimAgent lets an engineer describe a study in plain language. A coordinator agent plans the work and hands each step to specialist agents for network analysis, protection, contingencies, optimisation, simulation, RTDS operation and validation. Offline, the agents edit RSCAD drafts and run load flow, short-circuit, state-estimation, stability and protection studies. Online, they act on a live RSCAD FX case on the RTDS.</p><p>Nothing that changes a running case is executed without the operator’s approval, and every change and result is logged. The agents compute their numbers with built-in engines instead of recalling them, and each statement in the final report points to a stored result.</p>
+      <h2>Status &amp; upgrade plans</h2>
+      <ul><li>Research prototype with a browser interface, tested on IEEE benchmark networks</li><li>Works with different language-model providers</li><li>Next step: live multi-session operation on the RTDS rack</li></ul>
+      <h2>Demo</h2>
+      <div class="media-grid">
+        <figure class="media-item">
+          <video controls preload="metadata" playsinline width="420" height="236">
+            <source src="../assets/media/simagent-demo.mp4" type="video/mp4" />
+          </video>
+          <figcaption>SimAgent on the IEEE 9-bus system, offline and on a live RSCAD FX case.</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:0.85rem"><a href="../demos.html">All demos →</a></p>
+    </div>
+  </div></section>
+
+  <div id="site-footer"></div>
+  <script src="../js/components.js"></script>
+</body>
+</html>
